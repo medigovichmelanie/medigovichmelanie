@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hello! 👋 I'm Melanie Medigovich
 
-<!--
-**medigovichmelanie/medigovichmelanie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**💻 Full Stack Developer** | **✨ Turning ideas into functional solutions**
 
-Here are some ideas to get you started:
+*"From Python backends to React interfaces - I build bridges between logic and design."*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Toolkit
+- **Frontend:** React | JavaScript | HTML/CSS | Bootstrap  
+- **Backend:** Python (Flask) | Node.js | REST APIs  
+- **Tools:** Git | Docker | PostgreSQL | Stripe  
+
+## 🌱 Currently Growing
+- Mastering React performance optimization  
+- Exploring microservices architecture  
+- Contributing to open-source projects  
+
+📫 **Let's connect:**  
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/medigovichmelaniedana/)  
+✉️ medigovichmelanie@gmail.com  
